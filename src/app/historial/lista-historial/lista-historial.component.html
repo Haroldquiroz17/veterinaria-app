@@ -1,0 +1,219 @@
+<div class="container mt-4">
+
+  <div class="card shadow">
+
+    <div class="card-header bg-warning text-dark">
+
+      <div class="d-flex justify-content-between align-items-center">
+
+        <h2 class="mb-0">
+
+          📋 Historial Médico
+
+        </h2>
+
+        <div>
+
+          <a
+            routerLink="/"
+            class="btn btn-light me-2">
+
+            🏠 Inicio
+
+          </a>
+
+          <a
+            routerLink="/registro-historial"
+            class="btn btn-success">
+
+            ➕ Nuevo Historial
+
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+
+
+
+
+    <div class="card-body">
+
+      <!-- BUSCADOR -->
+
+      <input
+
+        type="text"
+
+        class="form-control mb-4"
+
+        placeholder="🔍 Buscar por mascota..."
+
+        [(ngModel)]="textoBusqueda">
+
+
+
+
+
+      <!-- TABLA -->
+
+      <div *ngIf="historialesFiltrados.length > 0; else sinHistorial">
+
+        <table class="table table-hover table-striped">
+
+          <thead class="table-warning">
+
+            <tr>
+
+              <th>Mascota</th>
+
+              <th>Especie</th>
+
+              <th>Fecha</th>
+
+              <th>Diagnóstico</th>
+
+              <th>Tratamiento</th>
+
+              <th>Observaciones</th>
+
+            </tr>
+
+          </thead>
+
+
+
+
+
+          <tbody>
+
+            <tr *ngFor="let historial of historialesFiltrados">
+
+              <td>
+
+                <span *ngIf="historial.especie == 'Perro'">
+
+                  🐶
+
+                </span>
+
+                <span *ngIf="historial.especie == 'Gato'">
+
+                  🐱
+
+                </span>
+
+                <span *ngIf="historial.especie == 'Otro'">
+
+                  🐾
+
+                </span>
+
+                {{ historial.mascota }}
+
+              </td>
+
+
+
+
+
+              <td>
+
+                {{ historial.especie }}
+
+              </td>
+
+
+
+
+
+              <td>
+
+                {{ historial.fecha }}
+
+              </td>
+
+
+
+
+
+              <td>
+
+                {{ historial.diagnostico }}
+
+              </td>
+
+
+
+
+
+              <td>
+
+                {{ historial.tratamiento }}
+
+              </td>
+
+
+
+
+
+              <td>
+
+                {{ historial.observaciones }}
+
+              </td>
+
+            </tr>
+
+          </tbody>
+
+        </table>
+
+      </div>
+
+
+
+
+
+      <!-- SIN HISTORIALES -->
+
+      <ng-template #sinHistorial>
+
+        <div class="alert alert-warning text-center">
+
+          📋 No existen historiales registrados.
+
+        </div>
+
+      </ng-template>
+
+
+
+
+
+      <hr>
+
+
+
+
+
+      <h5 class="text-end">
+
+        Total de historiales:
+
+        <span class="badge bg-warning text-dark">
+
+          {{ historialesFiltrados.length }}
+
+        </span>
+
+      </h5>
+
+    </div>
+
+  </div>
+
+</div>

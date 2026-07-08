@@ -1,59 +1,130 @@
-# VeterinariaApp
+# 📌 Integrantes
+- Quiroz Carrillo Harold
+- Vergaray Huamani Diego
+- Lipa Zapata Nadia
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.0.6.
+# 🐾 Veterinaria PetCare
 
-## Development server
+## 📌 Descripción del proyecto
 
-To start a local development server, run:
+Veterinaria PetCare es una aplicación web desarrollada en Angular que permite digitalizar la gestión de una clínica veterinaria.
 
-```bash
-ng serve
-```
+El sistema permite registrar mascotas, gestionar citas médicas mediante una agenda visual y consultar el historial médico de cada paciente.
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+La aplicación busca reemplazar procesos manuales como registros en papel y facilitar el control de información de las mascotas.
 
-## Code scaffolding
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+# 🎯 Problema identificado
 
-```bash
-ng generate component component-name
-```
+Actualmente muchas clínicas veterinarias gestionan la información de sus pacientes de manera manual, generando problemas como:
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+- Dificultad para organizar citas.
+- Pérdida de información médica.
+- Falta de seguimiento del historial de atención.
+- Demora en la consulta de datos de mascotas.
 
-```bash
-ng generate --help
-```
 
-## Building
+# 💡 Solución propuesta
 
-To build the project run:
+Se desarrolló una aplicación web que permite:
 
-```bash
-ng build
-```
+✅ Registrar mascotas y sus datos principales.
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+✅ Agendar citas médicas.
 
-## Running unit tests
+✅ Visualizar citas mediante un calendario.
 
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+✅ Cambiar estados de atención.
 
-```bash
-ng test
-```
+✅ Consultar historial médico por mascota.
 
-## Running end-to-end tests
 
-For end-to-end (e2e) testing, run:
+# 🚀 Tecnologías utilizadas
 
-```bash
-ng e2e
-```
+## Frontend
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+- Angular
+- TypeScript
+- HTML5
+- CSS3
+- Bootstrap 5
 
-## Additional Resources
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+## Herramientas
+
+- Visual Studio Code
+- Angular CLI
+- GitHub
+
+
+
+# 📋 Funcionalidades principales
+
+## 🐶 Módulo Mascotas
+
+Permite:
+
+- Registrar nuevas mascotas.
+- Visualizar mascotas registradas.
+- Consultar información básica del paciente.
+
+
+## 📅 Módulo Citas
+
+Permite:
+
+- Registrar citas médicas.
+- Visualizar lista de citas.
+- Buscar citas por mascota.
+- Modificar estado:
+  - Pendiente.
+  - Atendida.
+  - Cancelada.
+
+- Visualización mediante calendario.
+
+
+## 📋 Módulo Historial Médico
+
+Permite:
+
+- Registrar atención médica.
+- Guardar diagnóstico.
+- Registrar tratamiento.
+- Guardar observaciones.
+- Consultar historial por mascota.
+
+
+# 🧩 Elementos Angular implementados
+
+## Componentes
+
+- Dashboard.
+- Registro de mascotas.
+- Lista de mascotas.
+- Registro de citas.
+- Lista de citas.
+- Registro de historial.
+- Lista de historial.
+
+
+## Servicios
+
+- MascotaService.
+- CitaService.
+- HistorialService.
+
+
+## Pipes personalizados
+
+- EstadoCitaPipe.
+- FormatoFechaPipe.
+
+
+## Directivas personalizadas
+
+- ResaltarCitaDirective.
+
+Permite destacar visualmente las citas según su estado.
+
+

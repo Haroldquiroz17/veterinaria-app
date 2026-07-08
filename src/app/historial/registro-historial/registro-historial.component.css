@@ -1,0 +1,110 @@
+/* Fondo de la página */
+
+.container{
+
+    max-width:900px;
+
+}
+
+
+
+
+
+/* Tarjeta principal */
+
+.card{
+
+    border:none;
+
+    border-radius:15px;
+
+}
+
+
+
+
+
+/* Encabezado */
+
+.card-header{
+
+    font-size:24px;
+
+    font-weight:bold;
+
+}
+
+
+
+
+
+/* Etiquetas */
+
+.form-label{
+
+    font-weight:600;
+
+}
+
+
+
+
+
+/* Controles */
+
+.form-control,
+.form-select{
+
+    border-radius:10px;
+
+}
+
+
+
+
+
+/* Textareas */
+
+textarea{
+
+    resize:none;
+
+}
+
+
+
+
+
+/* Botón principal */
+
+.btn-warning{
+
+    font-weight:bold;
+
+    min-width:220px;
+
+}
+
+
+
+
+
+/* Botón secundario */
+
+.btn-secondary{
+
+    min-width:180px;
+
+}
+
+
+
+
+
+/* Espaciado entre botones */
+
+.text-center .btn{
+
+    margin-top:10px;
+
+}

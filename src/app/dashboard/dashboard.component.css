@@ -1,0 +1,51 @@
+.container {
+  animation: aparecer 0.5s ease-in-out;
+}
+
+
+h1 {
+  font-family: Arial, sans-serif;
+}
+
+
+.card {
+  border-radius: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+
+.card-title {
+  font-weight: bold;
+}
+
+
+button {
+  border-radius: 20px;
+  padding: 10px 25px;
+}
+
+
+.lead {
+  color: #555;
+}
+
+
+/* Animación inicial */
+@keyframes aparecer {
+
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+}

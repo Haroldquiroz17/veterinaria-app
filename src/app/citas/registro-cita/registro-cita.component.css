@@ -1,0 +1,98 @@
+.container {
+  max-width: 900px;
+}
+
+
+
+.card {
+
+  border-radius: 15px;
+  overflow: hidden;
+
+}
+
+
+
+.card-header {
+
+  padding: 20px;
+
+}
+
+
+
+.card-header h2 {
+
+  margin: 0;
+  font-weight: bold;
+
+}
+
+
+
+.card-body {
+
+  padding: 30px;
+
+}
+
+
+
+.form-label {
+
+  font-weight: 600;
+
+}
+
+
+
+.form-control,
+.form-select {
+
+  border-radius: 10px;
+
+}
+
+
+
+textarea {
+
+  resize: none;
+
+}
+
+
+
+.btn {
+
+  border-radius: 10px;
+  font-weight: 600;
+
+}
+
+
+
+.btn-success {
+
+  padding-left: 35px;
+  padding-right: 35px;
+
+}
+
+
+
+.btn-secondary {
+
+  padding-left: 25px;
+  padding-right: 25px;
+
+}
+
+
+
+hr {
+
+  margin-top: 25px;
+  margin-bottom: 25px;
+
+}

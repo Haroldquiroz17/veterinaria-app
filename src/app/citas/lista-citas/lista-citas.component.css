@@ -1,0 +1,89 @@
+.container {
+  max-width: 1100px;
+}
+
+
+.card {
+
+  border-radius: 15px;
+  overflow: hidden;
+
+}
+
+
+
+.card-header {
+
+  padding: 20px;
+
+}
+
+
+
+.card-header h2 {
+
+  font-weight: bold;
+
+}
+
+
+
+.table {
+
+  margin-top: 20px;
+
+}
+
+
+
+.table th {
+
+  text-align: center;
+
+}
+
+
+
+.table td {
+
+  text-align: center;
+
+  vertical-align: middle;
+
+}
+
+
+
+.form-control {
+
+  border-radius: 10px;
+
+}
+
+
+
+.btn {
+
+  border-radius: 10px;
+
+}
+
+
+
+.badge {
+
+  padding: 8px 12px;
+
+  font-size: 14px;
+
+}
+
+
+
+.alert {
+
+  border-radius: 12px;
+
+  font-size: 18px;
+
+}

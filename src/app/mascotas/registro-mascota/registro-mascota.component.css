@@ -1,0 +1,100 @@
+.container {
+  max-width: 900px;
+}
+
+
+/* Tarjeta principal */
+
+.card {
+
+  border-radius: 15px;
+  overflow: hidden;
+
+}
+
+
+/* Encabezado */
+
+.card-header {
+
+  padding: 20px;
+
+}
+
+
+.card-header h2 {
+
+  margin: 0;
+  font-weight: bold;
+
+}
+
+
+
+/* Campos del formulario */
+
+.form-label {
+
+  font-weight: 600;
+  color: #333;
+
+}
+
+
+.form-control,
+.form-select {
+
+  border-radius: 8px;
+  padding: 10px;
+
+}
+
+
+.form-control:focus,
+.form-select:focus {
+
+  border-color: #0d6efd;
+  box-shadow: 0 0 5px rgba(13,110,253,.3);
+
+}
+
+
+
+/* Separador */
+
+hr {
+
+  margin-top: 25px;
+  margin-bottom: 25px;
+
+}
+
+
+
+/* Título propietario */
+
+h4 {
+
+  color: #198754;
+  font-weight: bold;
+
+}
+
+
+
+/* Botón */
+
+.btn-success {
+
+  border-radius: 25px;
+  font-weight: bold;
+  transition: .3s;
+
+}
+
+
+.btn-success:hover {
+
+  transform: scale(1.05);
+
+}

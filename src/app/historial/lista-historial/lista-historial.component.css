@@ -1,0 +1,115 @@
+/* Contenedor principal */
+
+.container{
+
+    max-width:1200px;
+
+}
+
+
+
+
+
+/* Tarjeta */
+
+.card{
+
+    border:none;
+
+    border-radius:15px;
+
+}
+
+
+
+
+
+/* Encabezado */
+
+.card-header{
+
+    font-size:24px;
+
+    font-weight:bold;
+
+}
+
+
+
+
+
+/* Tabla */
+
+.table{
+
+    vertical-align:middle;
+
+}
+
+
+
+
+
+.table th{
+
+    text-align:center;
+
+}
+
+
+
+
+
+.table td{
+
+    vertical-align:middle;
+
+}
+
+
+
+
+
+/* Buscador */
+
+.form-control{
+
+    border-radius:10px;
+
+}
+
+
+
+
+
+/* Botones */
+
+.btn{
+
+    font-weight:bold;
+
+}
+
+
+
+
+
+/* Badge del total */
+
+.badge{
+
+    font-size:16px;
+
+}
+
+
+
+
+
+/* Mensaje cuando no existen historiales */
+
+.alert{
+
+    font-size:18px;
+
+}

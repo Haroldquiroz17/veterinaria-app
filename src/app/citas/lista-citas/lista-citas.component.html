@@ -1,0 +1,570 @@
+<div class="container mt-4">
+
+
+  <div class="card shadow">
+
+
+
+    <div class="card-header bg-info text-white">
+
+
+      <div class="d-flex justify-content-between align-items-center">
+
+
+        <h2 class="mb-0">
+
+          📅 Lista de Citas
+
+        </h2>
+
+
+
+
+        <div>
+
+
+          <a
+            routerLink="/"
+            class="btn btn-light me-2">
+
+            🏠 Inicio
+
+          </a>
+
+
+
+
+          <a
+            routerLink="/registro-cita"
+            class="btn btn-warning">
+
+            ➕ Nueva Cita
+
+          </a>
+
+
+        </div>
+
+
+      </div>
+
+
+    </div>
+
+
+
+
+
+
+
+    <div class="card-body">
+
+
+
+
+
+      <!-- BUSCADOR -->
+
+      <input
+
+        type="text"
+
+        class="form-control mb-4"
+
+        placeholder="🔍 Buscar por mascota..."
+
+        [(ngModel)]="textoBusqueda">
+
+
+
+
+
+
+
+      <!-- TABLA DE CITAS -->
+
+
+      <div *ngIf="citasFiltradas.length > 0; else sinCitas">
+
+
+
+        <table class="table table-hover table-striped">
+
+
+
+          <thead class="table-info">
+
+
+            <tr>
+
+
+              <th>
+                Mascota
+              </th>
+
+
+              <th>
+                Fecha
+              </th>
+
+
+              <th>
+                Hora
+              </th>
+
+
+              <th>
+                Motivo
+              </th>
+
+
+              <th>
+                Estado
+              </th>
+
+
+            </tr>
+
+
+          </thead>
+
+
+
+
+
+
+
+
+          <tbody>
+
+
+
+            <tr *ngFor="let cita of citasFiltradas">
+
+
+
+              <td>
+
+                {{ cita.mascota }}
+
+              </td>
+
+
+
+
+
+              <td>
+
+                {{ cita.fecha | formatoFecha }}
+
+              </td>
+
+
+
+
+
+              <td>
+
+                {{ cita.hora }}
+
+              </td>
+
+
+
+
+
+              <td>
+
+                {{ cita.motivo }}
+
+              </td>
+
+
+
+
+
+
+
+
+              <td>
+
+
+
+                <select
+
+                  class="form-select"
+
+                  [(ngModel)]="cita.estado"
+
+                  (change)="cambiarEstado(cita)">
+
+
+
+                  <option value="Pendiente">
+
+                    Pendiente
+
+                  </option>
+
+
+
+
+                  <option value="Atendida">
+
+                    Atendida
+
+                  </option>
+
+
+
+
+                  <option value="Cancelada">
+
+                    Cancelada
+
+                  </option>
+
+
+
+                </select>
+
+
+
+              </td>
+
+
+
+
+
+
+
+            </tr>
+
+
+
+          </tbody>
+
+
+
+
+
+        </table>
+
+
+      </div>
+
+
+
+
+
+
+
+
+
+      <!-- SIN CITAS -->
+
+
+      <ng-template #sinCitas>
+
+
+
+        <div class="alert alert-warning text-center">
+
+
+          📅 No hay citas registradas.
+
+
+        </div>
+
+
+
+      </ng-template>
+
+
+
+
+
+
+
+
+
+      <!-- TOTAL -->
+
+
+      <hr>
+
+
+
+
+
+      <h5 class="text-end">
+
+
+        Total de citas registradas:
+
+
+        <span class="badge bg-info">
+
+
+          {{ citasFiltradas.length }}
+
+
+        </span>
+
+
+      </h5>
+
+
+
+
+
+
+
+
+
+      <!-- ========================= -->
+      <!-- CALENDARIO -->
+      <!-- ========================= -->
+
+
+
+
+      <hr>
+
+
+
+
+      <h3 class="text-center mt-4">
+
+
+        📆 Calendario de citas
+
+
+      </h3>
+
+
+
+
+
+      <h4 class="text-center text-capitalize">
+
+
+        {{ mesActual }}
+
+
+      </h4>
+
+
+
+
+
+
+
+
+
+      <div class="row mt-4">
+
+
+
+
+
+        <div
+
+          class="col-md-3 mb-3"
+
+          *ngFor="let dia of diasMes">
+
+
+
+
+
+
+
+          <!-- DIRECTIVA PERSONALIZADA -->
+
+
+          <div
+
+            class="card shadow text-center"
+
+            [appResaltarCita]="obtenerCitaDia(dia)?.estado">
+
+
+
+
+
+
+
+
+            <div class="card-body">
+
+
+
+
+
+
+
+              <h5>
+
+
+                📅 {{ dia }}
+
+
+              </h5>
+
+
+
+
+
+
+
+
+
+              <!-- SI EXISTE CITA -->
+
+
+              <div
+
+                *ngIf="obtenerCitaDia(dia) as cita; else sinCita">
+
+
+
+
+
+
+
+                <p class="fw-bold">
+
+
+                      {{ obtenerIconoMascota(cita.especie) }}
+                      {{ cita.mascota }}
+
+
+                </p>
+
+
+
+
+
+
+
+                <p>
+
+
+                  ⏰ {{ cita.hora }}
+
+
+                </p>
+
+
+
+
+
+
+
+                <p>
+
+
+                  📝 {{ cita.motivo }}
+
+
+                </p>
+
+
+
+
+
+
+
+
+
+                <!-- PIPE ESTADO -->
+
+
+                <span class="badge bg-warning text-dark">
+
+
+                  {{ cita.estado | estadoCita }}
+
+
+                </span>
+
+
+
+
+
+
+
+
+              </div>
+
+
+
+
+
+
+
+
+
+              <!-- SIN CITA -->
+
+
+              <ng-template #sinCita>
+
+
+
+                <small class="text-muted">
+
+
+                  Sin citas
+
+
+                </small>
+
+
+
+              </ng-template>
+
+
+
+
+
+
+
+
+
+            </div>
+
+
+          </div>
+
+
+
+
+
+
+
+        </div>
+
+
+
+
+
+
+
+      </div>
+
+
+
+
+
+
+
+    </div>
+
+
+  </div>
+
+
+
+</div>

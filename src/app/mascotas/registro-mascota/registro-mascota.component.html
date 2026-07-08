@@ -1,0 +1,228 @@
+<div class="container mt-4">
+
+
+  <div class="card shadow">
+
+
+    <div class="card-header bg-primary text-white text-center">
+
+      <h2>
+        🐶 Registro de Mascota
+      </h2>
+
+    </div>
+
+
+
+    <div class="card-body">
+
+
+      <form (ngSubmit)="registrarMascota()">
+
+
+
+        <div class="row">
+
+
+          <div class="col-md-6 mb-3">
+
+            <label class="form-label">
+              Nombre de la mascota
+            </label>
+
+            <input 
+              type="text"
+              class="form-control"
+              placeholder="Ejemplo: Firulais"
+              [(ngModel)]="nombreMascota"
+              name="nombreMascota">
+
+          </div>
+
+
+
+          <div class="col-md-6 mb-3">
+
+            <label class="form-label">
+              Especie
+            </label>
+
+
+            <select 
+              class="form-select"
+              [(ngModel)]="especie"
+              name="especie">
+
+
+              <option value="">
+                Seleccionar
+              </option>
+
+              <option value="Perro">
+                Perro
+              </option>
+
+              <option value="Gato">
+                Gato
+              </option>
+
+              <option value="Otro">
+                Otro
+              </option>
+
+
+            </select>
+
+
+          </div>
+
+
+
+
+          <div class="col-md-6 mb-3">
+
+            <label class="form-label">
+              Raza
+            </label>
+
+
+            <input 
+              type="text"
+              class="form-control"
+              placeholder="Ejemplo: Labrador"
+              [(ngModel)]="raza"
+              name="raza">
+
+
+          </div>
+
+
+
+
+          <div class="col-md-6 mb-3">
+
+
+            <label class="form-label">
+              Edad
+            </label>
+
+
+            <input 
+              type="number"
+              class="form-control"
+              [(ngModel)]="edad"
+              name="edad">
+
+
+          </div>
+
+
+
+        </div>
+
+
+
+        <hr>
+
+
+
+        <h4>
+          👤 Datos del propietario
+        </h4>
+
+
+
+        <div class="row">
+
+
+
+          <div class="col-md-6 mb-3">
+
+
+            <label class="form-label">
+              Nombre del propietario
+            </label>
+
+
+            <input 
+              type="text"
+              class="form-control"
+              placeholder="Nombre completo"
+              [(ngModel)]="nombrePropietario"
+              name="nombrePropietario">
+
+
+          </div>
+
+
+
+
+
+          <div class="col-md-6 mb-3">
+
+
+            <label class="form-label">
+              Teléfono
+            </label>
+
+
+            <input 
+              type="tel"
+              class="form-control"
+              placeholder="999999999"
+              [(ngModel)]="telefono"
+              name="telefono">
+
+
+          </div>
+
+
+
+        </div>
+
+
+
+
+        <div class="text-center mt-4">
+
+
+          <button 
+            type="submit"
+            class="btn btn-success px-5">
+
+
+            Registrar Mascota
+
+
+          </button>
+
+
+
+          <a 
+            routerLink="/"
+            class="btn btn-secondary ms-3">
+
+
+            🏠 Volver al inicio
+
+
+          </a>
+
+
+
+        </div>
+
+
+
+
+      </form>
+
+
+
+    </div>
+
+
+  </div>
+
+
+</div>

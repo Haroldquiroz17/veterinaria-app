@@ -1,0 +1,265 @@
+<div class="container mt-4">
+
+  <div class="card shadow">
+
+    <div class="card-header bg-info text-white text-center">
+
+      <h2>
+        📅 Registro de Cita
+      </h2>
+
+    </div>
+
+    <div class="card-body">
+
+      <form (ngSubmit)="registrarCita()">
+
+        <div class="row">
+
+          <!-- Mascota -->
+
+          <div class="col-md-6 mb-3">
+
+            <label class="form-label">
+
+              🐾 Nombre de la mascota
+
+            </label>
+
+            <input
+
+              type="text"
+
+              class="form-control"
+
+              placeholder="Nombre de la mascota"
+
+              [(ngModel)]="mascota"
+
+              name="mascota"
+
+              required>
+
+          </div>
+
+
+
+
+
+          <!-- ESPECIE -->
+
+          <div class="col-md-6 mb-3">
+
+            <label class="form-label">
+
+              🐕 Especie
+
+            </label>
+
+            <select
+
+              class="form-select"
+
+              [(ngModel)]="especie"
+
+              name="especie"
+
+              required>
+
+              <option value="" disabled>
+
+                Seleccione una especie
+
+              </option>
+
+              <option value="Perro">
+
+                🐶 Perro
+
+              </option>
+
+              <option value="Gato">
+
+                🐱 Gato
+
+              </option>
+
+              <option value="Otro">
+
+                🐾 Otro
+
+              </option>
+
+            </select>
+
+          </div>
+
+
+
+
+
+          <!-- Fecha -->
+
+          <div class="col-md-6 mb-3">
+
+            <label class="form-label">
+
+              📅 Fecha
+
+            </label>
+
+            <input
+
+              type="date"
+
+              class="form-control"
+
+              [(ngModel)]="fecha"
+
+              name="fecha"
+
+              required>
+
+          </div>
+
+
+
+
+
+          <!-- Hora -->
+
+          <div class="col-md-6 mb-3">
+
+            <label class="form-label">
+
+              ⏰ Hora
+
+            </label>
+
+            <input
+
+              type="time"
+
+              class="form-control"
+
+              [(ngModel)]="hora"
+
+              name="hora"
+
+              required>
+
+          </div>
+
+
+
+
+
+          <!-- Estado -->
+
+          <div class="col-md-6 mb-3">
+
+            <label class="form-label">
+
+              🔵 Estado
+
+            </label>
+
+            <select
+
+              class="form-select"
+
+              [(ngModel)]="estado"
+
+              name="estado">
+
+              <option value="Pendiente">
+
+                Pendiente
+
+              </option>
+
+              <option value="Atendida">
+
+                Atendida
+
+              </option>
+
+              <option value="Cancelada">
+
+                Cancelada
+
+              </option>
+
+            </select>
+
+          </div>
+
+        </div>
+
+
+
+
+
+        <!-- Motivo -->
+
+        <div class="mb-3">
+
+          <label class="form-label">
+
+            📝 Motivo de consulta
+
+          </label>
+
+          <textarea
+
+            class="form-control"
+
+            rows="3"
+
+            placeholder="Ejemplo: Vacunación, control médico..."
+
+            [(ngModel)]="motivo"
+
+            name="motivo"
+
+            required>
+
+          </textarea>
+
+        </div>
+
+
+
+
+
+        <div class="text-center mt-4">
+
+          <button
+
+            type="submit"
+
+            class="btn btn-success px-5">
+
+            Registrar Cita
+
+          </button>
+
+          <a
+
+            routerLink="/"
+
+            class="btn btn-secondary ms-3">
+
+            🏠 Volver al inicio
+
+          </a>
+
+        </div>
+
+      </form>
+
+    </div>
+
+  </div>
+
+</div>
