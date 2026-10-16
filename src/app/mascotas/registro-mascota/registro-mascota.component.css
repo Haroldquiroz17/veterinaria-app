@@ -98,3 +98,13 @@ h4 {
   transform: scale(1.05);
 
 }
+
+
+/* Fondo general de la página de registro */
+:host {
+  display: block;
+  min-height: 100vh;
+  background-color: #f4f7f4;
+  padding-top: 1px;
+  padding-bottom: 30px;
+}
